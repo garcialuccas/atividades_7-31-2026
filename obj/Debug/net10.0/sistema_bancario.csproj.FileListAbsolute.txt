@@ -1,0 +1,14 @@
+C:\Users\54568203821\Desktop\atividades\sistema_bancario\bin\Debug\net10.0\sistema_bancario.exe
+C:\Users\54568203821\Desktop\atividades\sistema_bancario\bin\Debug\net10.0\sistema_bancario.deps.json
+C:\Users\54568203821\Desktop\atividades\sistema_bancario\bin\Debug\net10.0\sistema_bancario.runtimeconfig.json
+C:\Users\54568203821\Desktop\atividades\sistema_bancario\bin\Debug\net10.0\sistema_bancario.dll
+C:\Users\54568203821\Desktop\atividades\sistema_bancario\bin\Debug\net10.0\sistema_bancario.pdb
+C:\Users\54568203821\Desktop\atividades\sistema_bancario\obj\Debug\net10.0\sistema_bancario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\54568203821\Desktop\atividades\sistema_bancario\obj\Debug\net10.0\sistema_bancario.AssemblyInfoInputs.cache
+C:\Users\54568203821\Desktop\atividades\sistema_bancario\obj\Debug\net10.0\sistema_bancario.AssemblyInfo.cs
+C:\Users\54568203821\Desktop\atividades\sistema_bancario\obj\Debug\net10.0\sistema_bancario.csproj.CoreCompileInputs.cache
+C:\Users\54568203821\Desktop\atividades\sistema_bancario\obj\Debug\net10.0\sistema_bancario.dll
+C:\Users\54568203821\Desktop\atividades\sistema_bancario\obj\Debug\net10.0\refint\sistema_bancario.dll
+C:\Users\54568203821\Desktop\atividades\sistema_bancario\obj\Debug\net10.0\sistema_bancario.pdb
+C:\Users\54568203821\Desktop\atividades\sistema_bancario\obj\Debug\net10.0\sistema_bancario.genruntimeconfig.cache
+C:\Users\54568203821\Desktop\atividades\sistema_bancario\obj\Debug\net10.0\ref\sistema_bancario.dll
